@@ -33,15 +33,17 @@ tells the truth, one lies, and the third answers depending on his mood.
 a monster is behind you, so you get one question, to whichever guard
 reaches you first. you don't know which one he is.
 
-this cannot be solved for sure. if the guard you ask happens to be the
-moody one, his answer tells you nothing, and you only get one question.
-the famous version with a random god
-([the hardest logic puzzle ever](https://en.wikipedia.org/wiki/The_Hardest_Logic_Puzzle_Ever))
-gives you three questions for that reason.
+the moody guard makes it look hopeless, but you don't need to know who
+you got. you ask the same question whoever comes, and the moody one is
+random either way. draw all the cases on paper, who you asked and what
+each guard would say about each door, and a pattern shows up: the door
+to freedom is not treated like the other two.
 
-so the game does not promise certainty. it plays the scene a million
-times and shows you what the guards did. you have to read the numbers
-and pick a door.
+the game plays the scene a million times and shows you what came out.
+read the numbers carefully, then pick a door.
+
+(the famous version with a random god is
+[the hardest logic puzzle ever](https://en.wikipedia.org/wiki/The_Hardest_Logic_Puzzle_Ever).)
 
 
 ## play
@@ -73,6 +75,10 @@ on average the freedom door gets 2 + 1 + 1.5 = 4.5 points per run and
 each other door gets 2 + 3 + 1.5 = 6.5. out of 17.5 points in total, that
 is 4.5 / 17.5, about 25.7%, for the freedom door and about 37.1% for each
 of the others.
+
+and not only on average. in a single run the freedom door gets 4 or 5
+points and every other door gets 6 or 7, so it has the fewest points in
+every run. the million runs only make the percentages settle down.
 
 the door to freedom is always the one with the smallest number.
 
