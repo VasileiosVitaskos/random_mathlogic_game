@@ -12,10 +12,10 @@ class DoorGame:
         while True:
             print("You are in the first room here every action you take is simulated a million times. A monster is chasing you. You suddenly see 3 doors in front of you, guarded by 3 guards. You have heard that one of them is the Truth teller, one is a Liar, and one could be both based on his mood. Unfortunately, you only have time for one question to the first one that comes towards you, but you don't really know which of the three he is. Only one door leads to freedom.")
             print("Type your question, or 'hint1', 'hint2', or 'exit':")
-            answer = input()
+            answer = input().strip().lower()
             guess += 1
 
-            if any(phrase in answer for phrase in ["based on each one of you", "you and the other", "each one", "if I asked all of you", "if I asked everybody"]):
+            if any(phrase in answer for phrase in ["based on each one of you", "you and the other", "each one", "if i asked all of you", "if i asked everybody"]):
                 print("That is good. Now choose your door carefully.")
                 print(f"It took you {guess} guesses.")
                 break
@@ -42,10 +42,10 @@ class DoorGame:
             elif guardian == "Liar":
                 for door in door_counts:
                     if door != self.WinDoor:
-                        door_counts[door] += 3  # Liar gives +3 to non-WinDoor doors
+                        door_counts[door] += 3
                     else:
-                        door_counts[door] += 1  # Liar gives +1 to WinDoor
-            else:  
+                        door_counts[door] += 1
+            else:
                 option = random.choice([1, 2])
                 if option == 1:
                     door_counts[self.WinDoor] += 1
@@ -74,7 +74,10 @@ class DoorGame:
         return probabilities
 
     def play_game(self):
-        self.question_riddle()
+        guess, answer = self.question_riddle()
+        if answer == 'exit':
+            return
+
         probabilities = self.run_simulation()
 
         print("Probabilities of each door leading to freedom based on the simulation:")
@@ -89,7 +92,6 @@ class DoorGame:
         else:
             print(f"Sorry, the door to freedom was {self.WinDoor}. Better luck next time!")
 
-# Example of using the DoorGame class
-game = DoorGame()
-game.play_game()
-
+if __name__ == "__main__":
+    game = DoorGame()
+    game.play_game()
